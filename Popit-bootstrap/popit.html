@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru"> <!-- Cambiado a ruso para un SEO correcto basado en tu contenido -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pop It!</title>
+    <!-- 1. Bootstrap PRIMERO para establecer las bases del framework -->
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <!-- 2. Tu CSS personalizado SEGUNDO para que gane por Cascada -->
+    <link rel="stylesheet" href="./popit.css">
+</head>
+<body>
+    
+    <!-- HEADER CON FONDO -->
+    <header class="w-100">
+        <!-- BARRA DE NAVEGACIÓN OFICIAL DE BOOTSTRAP -->
+        <nav class="navbar navbar-expand-md navbar-dark bg-transparent py-3">
+            <div class="container">
+                <!-- Brand / Logo -->
+                <a class="navbar-brand logo" href="#">НЕ_ПУПЫРКА.РУ</a>
+                
+                <!-- Botón Hamburguesa: Solo visible en pantallas pequeñas (menores a md) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Contenedor de los enlaces: Se colapsa en móvil, se expande en desktop -->
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <!-- Eliminamos las clases d-flex manuales; Bootstrap maneja la grilla aquí -->
+                    <ul class="navbar-nav gap-3 gap-md-5 mt-3 mt-md-0 text-uppercase">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">O HAC</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">скИДКИ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">КОНТАКТЫ</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Hero Section Responsiva (Permanece igual, protegida dentro del flujo) -->
+        <div class="container">
+            <div class="hero text-center text-sm-start py-5">
+                <h1 class="display-1 fw-black">POP IT!</h1>
+                <p class="lead col-12 col-md-8 px-0">Лучшая игрушка-антистресс - бесконечная пупырчатая пленка!</p>
+                <button class="buy-btn">КУПИТЬ</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1: ¿Qué es Pop It? -->
+        <section class="py-5">
+            <div class="container">
+                <!-- Limitamos el ancho con las columnas de Bootstrap y centramos con mx-auto -->
+                <div class="section1 col-12 col-lg-9 mx-auto text-center">
+                    <h2 class="subtitle">Что такое Pop it?</h2>
+                    <p class="txt mt-3">Pop it дословно переводится как «лопни это». Это детская игра, процесс в которой можно сравнить с лопанием воздушно-пузырчатой упаковочной плёнки. Но в отличии от пленки поп-иты можно давить с характерными ощущениями и звуками «бесконечно»: десятки силиковынов пузырей просто выдавливаются в другую сторону.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Tarjetas de Productos -->
+        <section class="section2 py-5">
+            <div class="container">
+                <h2 class="subtitle text-center">Выбери свой Рор-It!</h2>
+                <div class="row justify-content-center g-4 mt-2">
+                    
+                    <!-- Tarjeta 1 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <!-- Añadimos .crd para que herede tu color de fondo personalizado -->
+                        <div class="crd h-100 text-center d-flex flex-column justify-content-between">
+                            <img src="./img/square.png" class="img-fluid mx-auto" style="max-height: 190px; object-fit: contain;" alt="square">
+                            <h3 class="my-3">Разноцветный квадратный</h3>
+                            <button class="buy-btn mt-auto">КУПИТЬ</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 2 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="crd h-100 text-center d-flex flex-column justify-content-between">
+                            <img src="./img/amongus.png" class="img-fluid mx-auto" style="max-height: 190px; object-fit: contain;" alt="amongUS">
+                            <h3 class="my-3">Разноцветный квадратный</h3>
+                            <button class="buy-btn mt-auto">КУПИТЬ</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 3 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="crd h-100 text-center d-flex flex-column justify-content-between">
+                            <img src="./img/round.png" class="img-fluid mx-auto" style="max-height: 190px; object-fit: contain;" alt="round">
+                            <h3 class="my-3">Разноцветный квадратный</h3>
+                            <button class="buy-btn mt-auto">КУПИТЬ</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Reglas de juego (Grid de 2 Columnas) -->
+        <section class="section3 py-5">
+            <div class="container">
+                <!-- Se convierte en fila: En móviles el texto va arriba e imagen abajo, en desktop van col-a-col -->
+                <div class="row align-items-center g-5">
+                    <div class="col-12 col-md-6">
+                        <h2 class="subtitle">Правила игры</h2>
+                        <p class="txt mt-3">Игроки ходят по очереди и нажимают на пупырки. Нужно обязательно заканчивать ряд который начали. Нажимать можно максимум на 3 пупырки одновременно (обязательно должны быть рядом, нельзя нажимать сразу несколько пупырок, если они не находятся впритык) Задача сделать так, чтобы соперник сходил последним. Кто ходил последним - тот проиграл!</p>
+                    </div>
+                    <div class="col-12 col-md-6 text-center">
+                        <!-- Quitamos el width="700px" rígido e inyectamos la clase responsiva -->
+                        <img id="pic" src="./img/photo.jpg" class="img-fluid rounded" alt="pic">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER RESPONSIVO -->
+    <footer class="py-4">
+        <div class="container">
+            <!-- Pasa de fila a columna en móviles para que no se encime el texto -->
+            <ul class="lownav d-flex flex-column flex-md-row justify-content-between align-items-center mb-0 px-0 gap-3">
+                <li class="fw-bold">НЕ ПУПЫРКА.РУ</li>
+                <li>Способы оплаты</li>
+                <li>Доставка</li>
+                <li>Опт</li>
+                <li>Контакты</li>
+            </ul>
+        </div>
+    </footer>
+<script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

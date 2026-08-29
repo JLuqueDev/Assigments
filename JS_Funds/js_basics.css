@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f9; 
+    padding: 20px;
+    line-height: 1.6;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+}
+.header + hr {
+    height: .8px;
+    color: #007bff;
+}
+h1, h2 {
+    font-style: italic;
+}
+.card {
+    background: white; 
+    padding: 30px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    max-width: 900px;
+    margin: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #594b285c; 
+    color: white; /
+}
+code {
+    border-radius: 3px;
+    background-color: rgb(245, 239, 220);
+    padding: 2px;
+}

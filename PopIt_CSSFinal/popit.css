@@ -1,0 +1,139 @@
+:root {
+    --top-padding: 50px 90px;
+    --main-font: -apple-system;
+    --font-color: #ffffff;
+    --btn-color: #cbf3f0;
+    --crd-buy-color: #ffbf69;
+    --font-btn-size: larger;
+    --font-title-size: xx-large;
+    --main-weight: 550; 
+    --title-weight: 800;
+    --text-weight: 100;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-image: url(./img/background.png);
+    background-size: cover;
+    background-position: center;
+}
+.topnav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: var(--main-weight);
+    font-size: var(--font-btn-size);
+    font-family: var(--main-font);
+}
+.logo {
+    padding: var(--top-padding);
+    margin: 0;
+}
+nav {
+    margin: 0;
+}
+.navbar {
+    list-style: none;
+    display: flex;
+    padding: var(--top-padding);
+    margin-right: 30px;
+    gap: 90px;
+}
+.hero {
+    margin: 120px 100px 110px;
+    padding-top: 50px;
+    gap: 20px;
+}
+h1 {
+    font-size: 200px;
+    margin-bottom: 20px;
+    font-family: arial black;
+    color: var(--font-color);
+}
+h1 + p {
+    color: var(--font-color);
+    font-family: var(--main-font);
+    font-size: var(--font-title-size);
+    font-weight: var(--main-weight);
+    margin: 20px 0;
+    width: 685px;
+}
+.buy-btn {
+    all: unset;
+    cursor: pointer;
+    margin: 120px 0 130px;
+    padding: 30px 90px;
+    font-size: var(--font-title-size);
+    font-family: var(--main-font);
+    background-color: var(--btn-color);
+}
+.section1 {
+    text-align: center;
+    margin: auto;
+    width: 900px;
+    font-family: var(--main-font);
+    margin-bottom: 110px;
+}
+.subtitle {
+    margin-bottom: 30px;
+    font-size: var(--font-title-size);
+    font-weight: var(--title-weight);
+    font-family: var(--main-font);
+}
+.txt {
+    font-weight: var(--text-weight);
+    line-height: 1.6;
+}
+.section2 {
+    background: var(--btn-color);
+    padding: 100px 0 0;
+    text-align: center;
+}
+.products {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.crd {
+    margin-top: 20px;
+    padding: 20px 40px;
+    background-color: var(--crd-buy-color);
+    font-size: var(--font-btn-size);
+}
+img + h3 {
+    margin-top: 20px;
+    font-family: var(--main-font);
+    font-weight: 400;
+}
+.section3 {
+    background-image: url(./img/bg-grid.png);
+    background-size: contain;
+    background-repeat: repeat-y;
+    background-position: center;
+    display: flex;
+}
+.section3 > div {
+    width: 60%;
+    font-family: var(--main-font);
+    margin: 100px;
+    padding-right: 100px;
+    align-content: center;
+}
+#pic {
+    padding: 100px 80px;
+}
+.lownav {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    color: var(--font-color);
+    background-color: #333333;
+    font-family: var(--main-font);
+    font-size: var(--font-btn-size);
+}

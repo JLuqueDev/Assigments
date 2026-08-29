@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Basics</title>
+    <link rel="stylesheet" href="./js_basics.css">
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <h1>JavaScript Basics</h1>
+            <p><strong>Author:</strong> Juan Diego Luque Diaz (JLuqueDev)</p>
+        </div>
+        
+        <hr>
+        <h2>1. Comparison Operators</h2>
+        <p>These are technical symbols that evaluate the mathematical, value-based, or type-based relationship between two expressions or operands. The JavaScript engine processes this relationship and returns a strictly boolean value (<code>true</code> or <code>false</code>). They form the basis for flow control in software.</p>
+        
+        <table>
+            <caption><strong>Comparison Operators table</strong></caption>
+            <tr>
+                <th>Operator </th>
+                <th>Technical Name </th>
+                <th>What does it do? </th>
+            </tr>
+            <tr>
+                <td>==</td>
+                <td>Loose Equality </td>
+                <td>Compares value only, forcing type coercion if data types differ. </td>
+            </tr>
+            <tr>
+                <td>=== </td>
+                <td>Strict Equality </td>
+                <td>Compares both value AND data type without coercion (Industry standard). </td>
+            </tr>
+            <tr>
+                <td>!= </td>
+                <td>Loose Inequality </td>
+                <td>Returns <code>true</code> if values are different, ignoring the data type.</td>
+            </tr>
+            <tr>
+                <td>!==</td>
+                <td>Strict Inequality</td>
+                <td>Returns <code>true</code> if either values or types are different (Industry standard).</td>
+            </tr>
+            <tr>
+                <td>&gt;</td>
+                <td>Greater than</td>
+                <td>Returns <code>true</code> if the left operand is strictly greater than the right one.</td>
+            </tr>
+            <tr>
+                <td>&lt;</td>
+                <td>Less than</td>
+                <td>Returns <code>true</code> if the left operand is strictly less than the right one.</td>
+            </tr>
+            <tr>
+                <td>&gt;=</td>
+                <td>Greater than or equal to</td>
+                <td>Returns <code>true</code> if the left operand is greater than or exactly equal to the right.</td>
+            </tr>
+            <tr>
+                <td>&lt;=</td>
+                <td>Less than or equal to</td>
+                <td>Returns <code>true</code> if the left operand is less than or exactly equal to the right.</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>2. Logical Operators</h2>
+        <p>Logical operators act as connectors that allow you to combine, negate, or condition multiple boolean operations. They evaluate expressions from left to right and determine a final result based on algebraic truth tables.</p>
+        <p><strong>Core types:</strong></p>
+        <ul>
+            <li><strong><code>&amp;&amp;</code> (AND):</strong> Requires all evaluated conditions to be <code>true</code> to return <code>true</code>. If it encounters a single <code>false</code>, it halts evaluation immediately (short-circuit evaluation).</li>
+            <li><strong><code>||</code> (OR):</strong> Requires at least one condition to be <code>true</code> to return <code>true</code>. It only returns <code>false</code> if absolutely all conditions evaluate to <code>false</code>.</li>
+            <li><strong><code>!</code> (NOT):</strong> A unary operator that inverts the boolean state of the value that follows it (flips <code>true</code> to <code>false</code> and vice versa).</li>
+        </ul>
+
+        <hr>
+
+        <h2>3. Conditionals</h2>
+        <p>Control structures that branch the linearity of code execution. They allow the software to make decisions at runtime: if a logical condition evaluates to <code>true</code>, an isolated block of code runs; if <code>false</code>, the program takes an alternative path.</p>
+        <p><strong>Core Keywords:</strong></p>
+        <ul>
+            <li><strong><code>if</code>:</strong> The opening block. Executes its inner code if the condition inside the parentheses evaluates to a truthy value.</li>
+            <li><strong><code>else if</code>:</strong> Allows you to chain multiple sequential conditions down the line if the previous conditions failed. You can use as many as your logic requires.</li>
+            <li><strong><code>else</code>:</strong> The default fallback block. It does not take any condition; it simply executes if absolutely every preceding <code>if</code> or <code>else if</code> block turned out to be <code>false</code>.</li>
+        </ul>
+
+        <hr>
+
+        <h2>4. Arrays (Lists/Collections)</h2>
+        <ul>
+            <li><strong>Creation (Literal syntax):</strong> Defined by wrapping elements inside square brackets [ ], separated by commas.</li>
+            <li><strong>Access:</strong> Reading or mutating a value is achieved by invoking the array name followed by the index in square brackets: array[index].</li>
+            <li><strong>Mutation methods:</strong></li>
+            <li><strong>push(element):</strong> Appends an element to the end of the array.</li>
+            <li><strong>pop():</strong> Removes and returns the last element of the array.</li>
+            <li><strong>unshift(element):</strong> Prepends an element to the beginning of the array.</li>
+            <li><strong>shift():</strong> Removes the first element of the array.</li>
+            <li><strong>length:</strong> A native property that returns the total count of items.</li>
+        </ul>
+
+        <hr>
+
+        <h2>5. Loops</h2>
+        <p>Control structures that repeat the execution of a specific block of code iteratively as long as a specified logical condition remains <code>true</code>. They are vital for automating repetitive tasks and processing massive datasets.</p>
+        <p><strong>Core types:</strong></p>
+        <ul>
+            <li><strong><code>for</code> (Definite loop):</strong> Best used when you know in advance how many times you need to iterate. It is composed of three parts in its setup declaration: counter initialization, stop condition, and step increment/decrement.</li>
+            <li><strong><code>while</code> (Indefinite loop):</strong> Best used when the number of iterations depends on a dynamic condition and you do not know exactly when it will stop. It executes the block continuously as long as the condition is true. <em>Warning: if the condition never flips to false, you will trigger an infinite loop that crashes memory.</em></li>
+        </ul>
+    </div>
+    <footer>
+        <p><em>Note: To see examples of the above concepts, please check the <strong>JS_examples.js</strong> file attached to this webpage, or open your browser's Developer Tools Console.</em></p>
+    </footer>
+
+
+
+    <script src="/JS_examples.js"></script>
+</body>
+</html>
